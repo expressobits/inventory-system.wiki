@@ -4,16 +4,25 @@ You can use item categories to highlight a slot that only accepts that type of i
 ## Creating Category
 Create a category via inventory editor
 1. Open Inventory Editor
+
 ![image](https://github.com/expressobits/inventory-system/assets/1673249/2bf12f88-031b-43b5-9b4c-65fa7aabc368)
+
 2. Open a item database
+
 ![image](https://github.com/expressobits/inventory-system/assets/1673249/4bb364a0-3e79-41a5-a300-b0970578e360)
+
 3. Create new item category in last top button
+
 ![image](https://github.com/expressobits/inventory-system/assets/1673249/3ccbc28e-98f3-4c81-abd7-9f9b7ef5fae6)
+
 4. Edit a new category created
+
 ![image](https://github.com/expressobits/inventory-system/assets/1673249/129e12b2-a553-4b91-8f47-d0537545474c)
 
 ## Adding a Category to an Item
+
 1. Open the item you want to put your category
+
 ![image](https://github.com/expressobits/inventory-system/assets/1673249/e5512cdd-48fd-4447-9b71-eeca8480e6d0)
 
 
