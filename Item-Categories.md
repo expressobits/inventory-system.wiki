@@ -2,7 +2,9 @@ You can use item categories to highlight a slot that only accepts that type of i
 ![image](https://github.com/expressobits/inventory-system/assets/1673249/9294b461-8d61-41e0-9980-60c5dca21136)
 
 ## Creating Category
-Create a category via inventory editor
+   Note: Creating by inventory editor or without, results in the same schema within the inventory database.
+
+### Create a category via inventory editor
 1. Open Inventory Editor
 
 ![image](https://github.com/expressobits/inventory-system/assets/1673249/2bf12f88-031b-43b5-9b4c-65fa7aabc368)
@@ -19,7 +21,13 @@ Create a category via inventory editor
 
 ![image](https://github.com/expressobits/inventory-system/assets/1673249/129e12b2-a553-4b91-8f47-d0537545474c)
 
+### Create a category via godot resources
+
+1. Create item category resource
+
 ## Adding a Category to an Item
+
+![image](https://github.com/expressobits/inventory-system/assets/1673249/11e9b2c2-1ba5-4988-a644-9d8c095eb7f5)
 
 1. Open the item you want to put your category
 
