@@ -25,9 +25,19 @@ You can use item categories to highlight a slot that only accepts that type of i
 
 1. Create item category resource
 
-## Adding a Category to an Item
-
 ![image](https://github.com/expressobits/inventory-system/assets/1673249/11e9b2c2-1ba5-4988-a644-9d8c095eb7f5)
+
+![image](https://github.com/expressobits/inventory-system/assets/1673249/d63784e1-35b0-48ba-bd28-76cec28005e3)
+
+2. Edit a new category created
+
+![image](https://github.com/expressobits/inventory-system/assets/1673249/2ca4a681-4add-4546-ac9a-88a9ec27e097)
+
+3. Add new category to database resource
+
+![image](https://github.com/expressobits/inventory-system/assets/1673249/3996d513-264e-4686-8228-f08f78bc1d21)
+
+## Adding a Category to an Item
 
 1. Open the item you want to put your category
 
