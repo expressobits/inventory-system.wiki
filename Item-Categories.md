@@ -4,7 +4,7 @@ You can use item categories to highlight a slot that only accepts that type of i
 ## Creating Category
    Note: Creating by inventory editor or without, results in the same schema within the inventory database.
 
-### Create a category via Inventory Editor
+### Create a category **with** Inventory Editor
 1. Open Inventory Editor
 
 ![image](https://github.com/expressobits/inventory-system/assets/1673249/2bf12f88-031b-43b5-9b4c-65fa7aabc368)
@@ -21,7 +21,7 @@ You can use item categories to highlight a slot that only accepts that type of i
 
 ![image](https://github.com/expressobits/inventory-system/assets/1673249/129e12b2-a553-4b91-8f47-d0537545474c)
 
-### Create a Item Category without Inventory Editor
+### Create a Item Category **without** Inventory Editor
 
 1. Create item category resource
 
