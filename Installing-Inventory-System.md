@@ -18,7 +18,11 @@
 
 # Install via Git Modules
 1. Open a terminal in your project folder
+
 2. Type command for add submodule
+
 `git submodule add https://github.com/expressobits/inventory-system.git addons/inventory-system`
+
 3. Type command for start submodule
+
 `git submodule update --init --recursive`
