@@ -1,3 +1,4 @@
+## Addon Features
 The inventory system addon currently contains:
 ### Core
 Scripts with logical inventory system (Including node scripts for using Inventory)
@@ -24,6 +25,7 @@ Folder that includes icons to be displayed by resources or the editor.
 
 
 ***
+## Demo Features
 
 The inventory system demo has other extra features, these should be used as an example of a possible implementation of the addon:
 
