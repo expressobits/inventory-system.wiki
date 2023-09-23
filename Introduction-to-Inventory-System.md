@@ -21,3 +21,28 @@ Located in the *multiplayer* folder
 
 ### Icons
 Folder that includes icons to be displayed by resources or the editor.
+
+
+***
+
+
+The inventory system demo has other extra features, these should be used as an example of a possible implementation of the addon:
+
+###Base
+Folder that contains the resources created for example, such as items, recipes, craft stations, categories and the database (database.tres)
+A script is also included here that configures the inputs for the demo to work (default_actions.gd and setup_keys.gd)
+
+###FPS
+Folder containing scripts to demonstrate a first person singleplayer. This includes droppable items, items that remain in the player's hand, level, materials and props.
+There is also some specific logic added here, such as campfire.gd.
+
+###MP
+Folder that extends FPS features for high-level network demonstration of Godot 4.
+
+###UI
+Content connecting the addon node logic with the user interface. This folder is a demonstration: Ideally the user should implement their own version as each game should have its own UI version with its peculiarities.
+Attention: This feature is not mandatory, in the FPS example the use of a closet is demonstrated so that a UI is not necessary to show the contents of the inventory.
+Some developers tend to confuse an inventory system with UI features.
+
+###Assets
+Folder containing graphic resources for the example, most resources are authored by Kenney (https://kenney.nl/)
