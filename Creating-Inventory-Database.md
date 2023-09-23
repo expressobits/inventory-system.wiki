@@ -21,8 +21,8 @@ Creating Inventory Database
 ![image](https://github.com/expressobits/inventory-system/assets/1673249/03d57e28-705d-43e8-abe7-daadd8f4588d)
 
 From now on we can follow the tutorial to add any of these features:
-[TODO] Add Inventory Items
-[TODO] Add Recipes
-[TODO] Add Craft-Station
-[TODO] Add Item Category
+* [TODO] Add Inventory Items
+* [TODO] Add Recipes
+* [TODO] Add Craft-Station
+* [TODO] Add Item Category
 
