@@ -1,6 +1,6 @@
 The inventory system addon currently contains:
 ### Core
-with logical inventory system (Including node scripts for using Inventory)
+Scripts with logical inventory system (Including node scripts for using Inventory)
 Located in the *core* folder.
 
 ### Craft System
