@@ -16,7 +16,7 @@
 
 ![image](https://github.com/expressobits/inventory-system/assets/1673249/d19c0f79-bb92-407f-882c-08521d2655c1)
 
-### Install via Git Modules
+# Install via Git Modules
 1. Open a terminal in your project folder
 2. Type command for add submodule
 `git submodule add https://github.com/expressobits/inventory-system.git addons/inventory-system`
