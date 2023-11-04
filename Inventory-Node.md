@@ -38,8 +38,20 @@ Create a test script on the parent node of the inventory node, it will be used f
 
 ## Add Items to Inventory
 
+Let's create a variable pointing to the inventory, dragging it to the script while holding the control key.
 
+![godot windows opt tools 64_emNvmbmg6P](https://github.com/expressobits/inventory-system/assets/1673249/80ee0177-c02c-43d4-bf9f-f19bbd2b9782)
+Add a variable to link an item to the script, so we can add it to the inventory:
+```gdscript
+...
 
+@onready var inventory = $Inventory
 
-![Add node to script](https://github.com/expressobits/inventory-system/assets/1673249/9e696bdd-eb3b-49b8-b270-f0a5cefebe57)
+# Add this 👇
+@export var item : InventoryItem
+
+# Called when the node enters the scene tree for the first time.
+func _ready():
+...
+```
 
