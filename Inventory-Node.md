@@ -41,6 +41,37 @@ Create a test script on the parent node of the inventory node, it will be used f
 Let's create a variable pointing to the inventory, dragging it to the script while holding the control key.
 
 ![godot windows opt tools 64_emNvmbmg6P](https://github.com/expressobits/inventory-system/assets/1673249/80ee0177-c02c-43d4-bf9f-f19bbd2b9782)
+
+We added code to display slots each time we click the configured action "interact" which in the demo is the E key
+```gdscript
+func _process(delta):
+	if Input.is_action_just_pressed("interact"):
+		print("Inventory Slots:")
+		for slot in inventory.slots:
+			print("A Slot")
+```
+
+The result is this:
+```
+Inventory Slots:
+A Slot
+A Slot
+A Slot
+A Slot
+A Slot
+A Slot
+A Slot
+A Slot
+A Slot
+A Slot
+A Slot
+A Slot
+A Slot
+A Slot
+A Slot
+A Slot
+```
+
 Add a variable to link an item to the script, so we can add it to the inventory:
 ```gdscript
 ...
@@ -53,8 +84,10 @@ Add a variable to link an item to the script, so we can add it to the inventory:
 func _ready():
 ...
 ```
+
 Place an item in the inspector, here we place the 'wood' item that is in the demo database
 ![image](https://github.com/expressobits/inventory-system/assets/1673249/ddda5ce5-1d37-4373-8e90-9f4b299c2200)
+
 
 We added code that adds an item each time we click the Q key
 ```gdscript
