@@ -10,6 +10,7 @@ Welcome to the inventory-system wiki!
 
 #### Basics
 * [Creating Inventory Database](https://github.com/expressobits/inventory-system/wiki/Creating-Inventory-Database)
+* [Add items to inventory](https://github.com/expressobits/inventory-system/wiki/Inventory-Node#Add-items-to-inventory)
 
 #### Extras
 * [How to test multiplayer demo](https://github.com/expressobits/inventory-system/wiki/How-to-test-multiplayer-demo)
