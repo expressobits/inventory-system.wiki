@@ -32,6 +32,10 @@ In the node inspector, we can see the current inventory slots, we will use it to
 
 ![image](https://github.com/expressobits/inventory-system/assets/1673249/2c76aa84-34bc-46c3-8d1e-7fda7c2a38a5)
 
-## Create script to test
+Create script to test
+
+![image](https://github.com/expressobits/inventory-system/assets/1673249/b636a34f-bbf8-43a4-83f4-c9bc99af369a)
+
+
 
 
