@@ -72,7 +72,19 @@ A Slot
 A Slot
 ```
 
-Add a variable to link an item to the script, so we can add it to the inventory:
+Modify the code now to display when there is an item in the slot, its name and quantity, if not it displays the message "Empty"
+```gdscript
+func _process(delta):
+	if Input.is_action_just_pressed("interact"):
+		print("Inventory Slots:")
+		for slot in inventory.slots:
+			if slot.item != null:
+				print(slot.item.name," x ", slot.amount)
+			else:
+				print("Empty")
+```
+
+Let's configure an item to be added, add a variable to link an item to the script, so we can add it to the inventory:
 ```gdscript
 ...
 @onready var inventory = $Inventory
