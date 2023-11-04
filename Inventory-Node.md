@@ -40,3 +40,6 @@ Create a test script on the parent node of the inventory node, it will be used f
 
 
 
+
+![Add node to script](https://github.com/expressobits/inventory-system/assets/1673249/9e696bdd-eb3b-49b8-b270-f0a5cefebe57)
+
