@@ -1,6 +1,12 @@
 This tutorial teaches you how to work with the Inventory node.
 
+1.[Setup](https://github.com/expressobits/inventory-system/wiki/Inventory-Node/_edit#setup)
+2.[Create test script](https://github.com/expressobits/inventory-system/wiki/Inventory-Node/_edit#setup)
+
+## Setup
+
 Let's start with an empty scene
+
 ![image](https://github.com/expressobits/inventory-system/assets/1673249/73f81121-2288-46d6-b38c-2cf2d3ce63a3)
 
 Add an inventory node, the inventory node is the main structure of this addon.
@@ -20,4 +26,11 @@ This tutorial does not cover the database, we will use the database already avai
 Define the database, it should look like this.
 
 ![image](https://github.com/expressobits/inventory-system/assets/1673249/2cc35878-e94f-44d9-81f6-14c087b4458a)
+
+In the node inspector, we can see the current inventory slots, we will use it to view what is available within the inventory. Don't change anything now.
+
+![image](https://github.com/expressobits/inventory-system/assets/1673249/2c76aa84-34bc-46c3-8d1e-7fda7c2a38a5)
+
+## Create script to test
+
 
