@@ -20,6 +20,11 @@ Scripts that extend core and craft scripts creating a version that is compatible
 
 Located in the *multiplayer* folder
 
+### UI
+Content connecting the addon node logic with the user interface.
+Attention: This feature is not mandatory, in the FPS example the use of a closet is demonstrated so that a UI is not necessary to show the contents of the inventory.
+Some developers tend to confuse an inventory system with UI features.
+
 ### Icons
 Folder that includes icons to be displayed by resources or the editor.
 
@@ -39,11 +44,6 @@ There is also some specific logic added here, such as campfire.gd.
 
 ### MP
 Folder that extends FPS features for high-level network demonstration of Godot 4.
-
-### UI
-Content connecting the addon node logic with the user interface. This folder is a demonstration: Ideally the user should implement their own version as each game should have its own UI version with its peculiarities.
-Attention: This feature is not mandatory, in the FPS example the use of a closet is demonstrated so that a UI is not necessary to show the contents of the inventory.
-Some developers tend to confuse an inventory system with UI features.
 
 ### Assets
 Folder containing graphic resources for the example, most resources are authored by Kenney (https://kenney.nl/)
