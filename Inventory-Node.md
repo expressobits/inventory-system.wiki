@@ -103,8 +103,31 @@ Place an item in the inspector, here we place the 'wood' item that is in the dem
 
 We added code that adds an item each time we click the Q key
 ```gdscript
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta):
-	if Input.is_key_pressed(KEY_Q):
+			print(slot.item.name," x ", slot.amount)
+			else:
+				print("Empty")
+        # Add this 👇
+	if Input.is_action_just_pressed("add_item_a"):
 		inventory.add(item, 1)
+```
+
+Now after typing F1 (key that adds item configured in the demo) and then E (interaction key configured in the demo), you can see that an item has been added to the inventory.
+```
+Inventory Slots:
+Wood x 1
+Empty
+Empty
+Empty
+Empty
+Empty
+Empty
+Empty
+Empty
+Empty
+Empty
+Empty
+Empty
+Empty
+Empty
+Empty
 ```
