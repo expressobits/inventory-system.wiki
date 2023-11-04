@@ -2,7 +2,7 @@ This tutorial teaches you how to work with the Inventory node.
 
 1. [Setup](https://github.com/expressobits/inventory-system/wiki/Inventory-Node/_edit#setup)
 
-2. [Create test script](https://github.com/expressobits/inventory-system/wiki/Inventory-Node/_edit#setup)
+2. [Add Items to Inventory](https://github.com/expressobits/inventory-system/wiki/Inventory-Node/_edit#setup)
 
 ## Setup
 
@@ -32,10 +32,11 @@ In the node inspector, we can see the current inventory slots, we will use it to
 
 ![image](https://github.com/expressobits/inventory-system/assets/1673249/2c76aa84-34bc-46c3-8d1e-7fda7c2a38a5)
 
-Create script to test
+Create a test script on the parent node of the inventory node, it will be used for all our tests from now on.
 
-![image](https://github.com/expressobits/inventory-system/assets/1673249/b636a34f-bbf8-43a4-83f4-c9bc99af369a)
+![godot windows opt tools 64_elGgAzjtnD](https://github.com/expressobits/inventory-system/assets/1673249/b62be47d-67b6-4516-8183-e5a77fd02493)
 
+## Add Items to Inventory
 
 
 
