@@ -44,7 +44,6 @@ Let's create a variable pointing to the inventory, dragging it to the script whi
 Add a variable to link an item to the script, so we can add it to the inventory:
 ```gdscript
 ...
-
 @onready var inventory = $Inventory
 
 # Add this 👇
@@ -54,4 +53,13 @@ Add a variable to link an item to the script, so we can add it to the inventory:
 func _ready():
 ...
 ```
+Place an item in the inspector, here we place the 'wood' item that is in the demo database
+![image](https://github.com/expressobits/inventory-system/assets/1673249/ddda5ce5-1d37-4373-8e90-9f4b299c2200)
 
+We added code that adds an item each time we click the Q key
+```gdscript
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta):
+	if Input.is_key_pressed(KEY_Q):
+		inventory.add(item, 1)
+```
