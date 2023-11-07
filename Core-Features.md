@@ -5,12 +5,16 @@ The core folder contains the main resources of the inventory system:
 * ItemCategory
 * Slot
 
-### Nodes
+### Core Nodes
 * NodeInventorySystemBase
 * Hotbar
 * Inventory
 * InventoryHandler
-* HandItem2D
-* HandItem3D
+* HandItemHolder2D
+* HandItemHolder3D
 * DroppedItem2D
 * DroppedItem3D
+* Interactor
+
+### Extras
+* CharacterInventorySystem
