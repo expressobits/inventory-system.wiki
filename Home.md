@@ -4,7 +4,7 @@ Welcome to the inventory-system wiki!
 * [Introduction](https://github.com/expressobits/inventory-system/wiki/introduction-to-inventory-system)
    * [Core Features](https://github.com/expressobits/inventory-system/wiki/Core-Features)
 
-### Tutoriais
+### Tutorials
 #### Starting
 * [Install](https://github.com/expressobits/inventory-system/wiki/Installing-Inventory-System)
 
