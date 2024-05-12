@@ -1,6 +1,6 @@
 ### Create Resource Item Definition
 
-To create new items in a database, select the "New Item" option
+To create new items in a database, select the "_**New Item**_" option
 
 ![image](https://github.com/expressobits/inventory-system/assets/1673249/18413bc9-a9e1-41cc-a588-05ee0318ceed)
 
