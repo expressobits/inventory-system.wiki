@@ -79,7 +79,7 @@ func _process(delta):
 		print("Inventory Slots:")
 		for slot in inventory.slots:
 			if slot.item != null:
-				print(slot.item.name," x ", slot.amount)
+				print(slot.item.definition.name," x ", slot.amount)
 			else:
 				print("Empty")
 ```
@@ -103,7 +103,7 @@ Place an item in the inspector, here we place the 'wood' item that is in the dem
 
 We added code that adds an item each time we click the Q key
 ```gdscript
-			print(slot.item.name," x ", slot.amount)
+			print(slot.item.definition.name," x ", slot.amount)
 			else:
 				print("Empty")
         # Add this 👇
