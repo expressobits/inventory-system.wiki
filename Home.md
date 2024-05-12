@@ -10,7 +10,7 @@ Welcome to the inventory-system wiki!
 
 #### Basics
 * [Creating Inventory Database](https://github.com/expressobits/inventory-system/wiki/Creating-Inventory-Database)
-* [Creating Item Definition](https://github.com/expressobits/inventory-system/wiki/Add-Inventory-Items)
+* [Creating Item Definition](https://github.com/expressobits/inventory-system/wiki/Creating-Items-in-Database)
 * [Add items to inventory](https://github.com/expressobits/inventory-system/wiki/Inventory-Node#Add-items-to-inventory)
 
 #### Extras
