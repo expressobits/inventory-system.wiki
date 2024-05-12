@@ -1,12 +1,13 @@
 The core folder contains the main resources of the inventory system:
 ### Resources
 * InventoryItem
+* ItemDefinition
 * InventoryDatabase
 * ItemCategory
 * Slot
 
 ### Core Nodes
-* NodeInventorySystemBase
+* NodeInventories
 * Hotbar
 * Inventory
 * InventoryHandler
