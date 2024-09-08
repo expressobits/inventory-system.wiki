@@ -90,7 +90,7 @@ Let's configure an item to be added, add a variable to link an item to the scrip
 @onready var inventory = $Inventory
 
 # Add this 👇
-@export var item : InventoryItem
+@export var item : Item
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
